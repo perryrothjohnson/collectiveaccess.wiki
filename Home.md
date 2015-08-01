@@ -15,8 +15,8 @@ ref: [http://fragments.turtlemeat.com/image2-mysql-database-backup-restore-phpmy
 ref: [http://www.rackspace.com/knowledge_center/article/how-to-backup-your-mysql-database-with-phpmyadmin](http://www.rackspace.com/knowledge_center/article/how-to-backup-your-mysql-database-with-phpmyadmin)  
 ref [http://strftime.org](http://strftime.org)
 
-Or, to retrieve an artifact photo, first open a terminal on your local machine. Then, use the rsync command:  
-`$ rsync -avz [12345]@[myapp]-[domain].rhcloud.com:/var/lib/openshift/[12345]/app-root/runtime/repo/php/media/collectiveaccess/images/0/[file.jpg] /path/to/local/machine`  
+Or, to backup ALL artifact photos, first open a terminal on your local machine. Then, use the rsync command:  
+`$ rsync -avzr [12345]@[myapp]-[domain].rhcloud.com:/var/lib/openshift/[12345]/app-root/runtime/repo/php/media/collectiveaccess/images/0 /path/to/local/machine`  
 ref: [http://stackoverflow.com/questions/25142885/how-can-i-use-rsync-in-scalable-openshift-application](http://stackoverflow.com/questions/25142885/how-can-i-use-rsync-in-scalable-openshift-application)  
 ref: [http://docs.collectiveaccess.org/wiki/Backing_up_a_CollectiveAccess_installation](http://docs.collectiveaccess.org/wiki/Backing_up_a_CollectiveAccess_installation)
 
