@@ -20,6 +20,6 @@ Or, to backup ALL artifact photos, first open a terminal on your local machine. 
 ref: [http://stackoverflow.com/questions/25142885/how-can-i-use-rsync-in-scalable-openshift-application](http://stackoverflow.com/questions/25142885/how-can-i-use-rsync-in-scalable-openshift-application)  
 ref: [http://docs.collectiveaccess.org/wiki/Backing_up_a_CollectiveAccess_installation](http://docs.collectiveaccess.org/wiki/Backing_up_a_CollectiveAccess_installation)
 
-To **backup** the entire OpenShift application, use the command:  
+[BUG: doesn't work as of 2015-08-01] To **backup** the entire OpenShift application, use the command:  
 `[12345]@[myapp]-[domain].rhcloud.com 'snapshot' > [myapp].tar.gz`  
 ref: [https://developers.openshift.com/en/managing-backing-up-applications.html](https://developers.openshift.com/en/managing-backing-up-applications.html)
