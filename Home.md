@@ -23,6 +23,6 @@ ref: [http://docs.collectiveaccess.org/wiki/Backing_up_a_CollectiveAccess_instal
 Or, to backup ALL artifact PDF docs, first open a terminal on your local machine. Then, use the rsync command:  
 `$ rsync -avzr [12345]@[myapp]-[domain].rhcloud.com:/var/lib/openshift/[12345]/app-root/runtime/repo/php/media/collectiveaccess/workspace /path/to/local/machine`  
 
-[BUG: doesn't work as of 2015-08-01] To **backup** the entire OpenShift application, use the command:  
-`[12345]@[myapp]-[domain].rhcloud.com 'snapshot' > [myapp].tar.gz`  
+To **backup** the entire OpenShift application, use the command:  
+`rhc snapshot save [myapp]`  
 ref: [https://developers.openshift.com/en/managing-backing-up-applications.html](https://developers.openshift.com/en/managing-backing-up-applications.html)
